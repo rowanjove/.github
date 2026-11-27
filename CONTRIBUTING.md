@@ -2,13 +2,13 @@
 
 Thank you for your interest in contributing to RowanJove's open-source projects.
 
-We build **local-first software for personal computing** with a strong emphasis on reliability, quiet technology, and long-term maintainability.
+We build **standalone, offline-capable software for personal computing** with a strong emphasis on reliability, quiet technology, and long-term maintainability.
 
 ---
 
 ## Core Principles
 
-1. **Local-first**: User data belongs on the user's local disk in standard, transparent formats (SQLite, Markdown, JSON). Telemetry and remote dependencies should be strictly opt-in or avoided.
+1. **Data stays on disk**: User data belongs on the user's local disk in standard, transparent formats (SQLite, Markdown, JSON). Telemetry and remote dependencies should be strictly opt-in or avoided.
 2. **Maintenance depth > Repository count**: We prioritize stability, clean architecture, automated tests, and clear error recovery over cosmetic additions.
 3. **Facts over buzzwords**: Documentation and PR descriptions should focus on technical trade-offs, reproducible benchmarks, and concrete functionality rather than hype.
 
